@@ -11,6 +11,7 @@ public class Venta {
     private Libro libro;
     private Cliente cliente;
 
+    //Constructor
     public Venta(int id, LocalDate fecha, int cantidad, Libro libro, Cliente cliente) {
         setId(id);
         setFecha(fecha);

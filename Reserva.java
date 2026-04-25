@@ -10,6 +10,7 @@ public class Reserva {
     private Libro libro;
     private Cliente cliente;
 
+    //Constructor
     public Reserva(int id, LocalDate fecha, Libro libro, Cliente cliente) {
         setId(id);
         setFecha(fecha);

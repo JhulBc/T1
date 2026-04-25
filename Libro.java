@@ -7,6 +7,7 @@ public class Libro {
     private double precio;
     private int stock;
 
+    //Constructor
     public Libro(String isbn, String titulo, String autor, double precio, int stock) {
         setIsbn(isbn);
         setTitulo(titulo);

@@ -5,6 +5,7 @@ public class Cliente {
     private String nombre;
     private String correo;
 
+    //Constructor
     public Cliente(String dni, String nombre, String correo) {
         setDni(dni);
         setNombre(nombre);

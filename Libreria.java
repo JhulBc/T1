@@ -9,6 +9,7 @@ public class Libreria {
     private ArrayList<Venta> ventas;
     private ArrayList<Reserva> reservas;
 
+    //Constructor
     public Libreria() {
         this.libros   = new ArrayList<Libro>();
         this.clientes = new ArrayList<Cliente>();
